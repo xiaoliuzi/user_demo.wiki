@@ -30,7 +30,7 @@ Then the server will return the message:
 
 完成步骤：（待整理）：
 
-[ x ] 1.先编写基本的同主机的客户端和服务器通信程序，见chat_simple文件夹下的文件
+- [x] 1.先编写基本的同主机的客户端和服务器通信程序，见chat_simple文件夹下的文件
 
 [x] 2.编写基本的增删改查操作数据库程序，见mysql目录下，各个文件，详细自己封装的版本，请见main.c
 
