@@ -49,7 +49,7 @@ Then the server will return the message:
 - [X] 1.重组项目目录结构
 - [ ] 2.把零散的代码封装成函数
 - [ ] 3.使用libuv重写邮件服务器
-- [ ] 4.学习git，看http://iissnan.com/progit/
+- [X] 4.学习git，看http://iissnan.com/progit/
 - [ ] 5.将登录及密码验证的协议解析封装，为以后更多的协议解析做准备
 - [ ] 6.优化SQL命令字符串拼接部分，学习SQL注入攻击
 - [ ] 7.将字符串判断部分，整合到协议解析中
