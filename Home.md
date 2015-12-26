@@ -94,13 +94,28 @@ Then the server will return the message:
 
 在处理 IO 的时候，阻塞和非阻塞都是同步 IO。只有使用了特殊的 API 才是异步 IO。
 
-|同步|IO multiplexing(select/poll/epoll)|
-|----------|--------|
-|         |阻塞/非阻塞|
+<table>
+    <tr>
+        <th rowspan="2">同步</th>
+        <th colspan="2">IO multiplexing(select/poll/epoll)</th>
+    </tr>
+    <tr>
+        <td>阻塞</td>
+        <td>非阻塞</td>
+    </tr>
+</table>
 
-
-|异步|Linux|Windows|.NET|
-|---|---|---|---|
-||AIO|IOCP|BeginInvoke/EndInvoke|
-
+<table>
+    <tr>
+        <th rowspan="2">异步</th>
+        <th >Linux</th>
+        <th >Windows</th>
+        <th >.NET</th>
+    </tr>
+    <tr>
+        <td>AIO</td>
+        <td>IOCP</td>
+        <td>BeginInvoke/EndInvoke</td>
+    </tr>
+</table>
 
